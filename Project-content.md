@@ -1,0 +1,15 @@
+* **main.pb** (main file)
+* **include**
+  * **dataPrj.pbi** (Module: data of project management window)
+  * **language.pbi** (Module:language management)
+  * **macro.pbi** (Module: macro of project)
+  * **mainForm.pbi** (Module: first window of project)
+  * **prj.pbi** (Module: global code of project)
+  * **ProjectForm.pbi** (Module: window of project)
+  * **ToolsBar.pbi** (Module: management of toolbar)
+* **img**
+  * **DeleteFile.png** (used by mainForm.pbi)
+  * **EditProject.png** (used by mainForm.pbi)
+  * **NewProject.png** (used by mainForm.pbi)
+  * **SaveProject.png** (used by mainForm.pbi)
+  * **SaveAs.png** (used by mainForm.pbi)
